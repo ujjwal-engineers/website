@@ -27,6 +27,15 @@ const QuickLinks = () => {
                             <p> Ambernath (E), Dist. Thane</p>
                             <p>Maharashtra 421501, India</p>
 
+
+                            
+
+                            <p id='address-title'>Branch Office</p>
+
+                            <p>1/2, 2nd Floor, City Point Complex Mahendranagar Circle,</p>
+                            <p> Halvad Road, Mahendranagar Rajkot Morbi</p>
+                            <p>Gujarat India 363642</p>
+
                             <div className='address'>
                                 <Link to="mailto:info@ujjwalengineers.com">info@ujjwalengineers.com</Link>
                                 <Link to="whatsapp://send/?phone=+919867215033">+91 9867215033</Link>
@@ -100,7 +109,6 @@ const QuickLinks = () => {
                         <h1>Policy</h1>
                         <ul>
                             <li><Link to={UdyamBroucher} target='_blank' >Company Brochure</Link></li>
-                            <li><Link to={UdyamCertificate} target='_blank' >Udyam Registration Certificate</Link></li>
                             <li><Link to={PolicyEnglish} target='_blank'>Quality Policy - English</Link></li>
                             <li><Link to={PolicyMarathi} target='_blank'>Quality Policy - Marathi</Link></li>
                             <li><Link to="/privacy-policy">Privacy Policy</Link></li>
